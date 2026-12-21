@@ -34,7 +34,7 @@ jobs:
       DATABASE_MYSQL_HOST: 127.0.0.1
     steps:
     - uses: actions/checkout@v2
-    - uses: ruby/setup-ruby@v1
+    - uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1
       with:
         ruby-version: ${{matrix.ruby}}
         bundler: 2.4.13
